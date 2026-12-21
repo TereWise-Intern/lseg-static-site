@@ -1512,7 +1512,7 @@ function attachEvents() {
 
 async function loadHspData() {
   try {
-    const dataUrl = "data/hsp_prices_20261217_a3e1ce85e11f.json";
+    const dataUrl = "data/hsp_prices_20261218_abf11b12b12f.json";
     const res = await fetch(dataUrl, { cache: "no-store" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     HSP_DATA = await res.json();
@@ -1534,7 +1534,7 @@ async function loadHspData() {
     simulate();
   } catch (err) {
     document.getElementById("log").textContent =
-      "Cannot load data/hsp_prices_20261217_a3e1ce85e11f.json. Use a static web server instead of opening file:// directly.\n" +
+      "Cannot load data/hsp_prices_20261218_abf11b12b12f.json. Use a static web server instead of opening file:// directly.\n" +
       (err.message || String(err));
   }
 }
